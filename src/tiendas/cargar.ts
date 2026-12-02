@@ -36,7 +36,12 @@ function revisar(slug: string, t: Tienda) {
   const falla = (texto: string) => errores.push(texto);
 
   if (!/^#[0-9a-f]{6}$/i.test(t.color)) falla(`el color "${t.color}" debe tener la forma #8a2d3b`);
-  else if (contrasteConBlanco(t.color) < 4.5) falla(`el color ${t.color} es muy claro para llevar texto blanco; usa uno más oscuro`);
+  else if (t.tema !== "oscuro" && contrasteConBlanco(t.color) < 4.5) falla(`el color ${t.color} es muy claro para llevar texto blanco; usa uno más oscuro`);
+  if (t.tema === "oscuro") {
+    if (!t.acento || !/^#[0-9a-f]{6}$/i.test(t.acento)) falla("el tema oscuro necesita un acento con la forma #d4a574");
+    // Sobre el acento va texto oscuro: tiene que ser un color claro.
+    else if (contrasteConBlanco(t.acento) > 3) falla(`el acento ${t.acento} es muy oscuro para un tema oscuro; usa uno más claro`);
+  }
   if (!t.muestra && !t.whatsapp) falla("falta el número de WhatsApp");
   if (t.whatsapp && !/^\d{11,15}$/.test(t.whatsapp)) falla("el WhatsApp va con indicativo y sin espacios, por ejemplo 573001234567");
   if (!t.muestra) t.enlaces.filter((e) => !e.url).forEach((e) => falla(`el enlace "${e.texto}" no tiene dirección`));
@@ -61,7 +66,7 @@ function revisar(slug: string, t: Tienda) {
     p.tallasAgotadas?.filter((talla) => !p.tallas?.includes(talla)).forEach((talla) => falla(`${nombre}: la talla agotada "${talla}" no está en sus tallas`));
   }
 
-  for (const archivo of [t.portada, ...t.productos.flatMap((p) => p.fotos)]) {
+  for (const archivo of [t.portada, ...(t.logo ? [t.logo] : []), ...t.productos.flatMap((p) => p.fotos)]) {
     if (!fotos[`./${slug}/fotos/${archivo}`]) falla(`no encuentro la foto fotos/${archivo}`);
   }
 
@@ -87,8 +92,9 @@ export async function prepararTienda(slug: string, productoId?: string) {
   // La prenda se ve vertical al compartirla; la tienda, horizontal.
   const [ancho, alto] = producto ? [900, 1200] : [1200, 630];
 
-  const [portada, productos, previa] = await Promise.all([
+  const [portada, logo, productos, previa] = await Promise.all([
     optimizar(slug, t.portada, [640, 960, 1400, 1600]),
+    t.logo ? optimizar(slug, t.logo, [152, 228]) : undefined,
     Promise.all(
       t.productos.map(async (p) => ({
         ...p,
@@ -99,6 +105,6 @@ export async function prepararTienda(slug: string, productoId?: string) {
     getImage({ src: original(slug, producto?.fotos[0] ?? t.portada), width: ancho, height: alto, fit: "cover", format: "jpg", quality: 78 }),
   ]);
 
-  const lista: TiendaLista = { ...t, slug, portada, productos };
+  const lista: TiendaLista = { ...t, slug, portada, logo, productos };
   return { tienda: lista, producto, vistaPrevia: { src: previa.src, ancho: ancho!, alto: alto! } };
 }

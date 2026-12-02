@@ -39,15 +39,15 @@ $91.900 la renovación (otra página suya indica precios sin IVA; confirmar en e
 
 | | Perfil | Catálogo | Catálogo sin mensualidad | Negocio |
 |---|---|---|---|---|
-| Creación / primer pago | $99.900 | $249.000 | $399.000 | $549.000 |
-| Mensual | — | $59.900 | — | $119.900 |
-| Anual (2 meses gratis) | Renueva $59.900 | $599.000 | Renueva $129.900 | $1.199.000 |
+| Creación / primer pago | $79.900 | $249.000 | $399.000 | $549.000 |
+| Mensual | $14.900 | $59.900 | — | $119.900 |
+| Anual (2 meses gratis) | $149.000 | $599.000 | Renueva $129.900 | $1.199.000 |
 | Entrega propuesta | 3 días hábiles | 5 días hábiles | 5 días hábiles | 10 días hábiles |
 | Fotos de productos | Hasta 150 | Hasta 300 | Hasta 300 | Más de 300 (300 cargadas en la creación) |
-| Cambios | 2 al año; extra $15.000 | 12 al mes | 10 por $39.900 | 25 al mes |
+| Cambios | 2 al mes; extra $15.000 | 12 al mes | 10 por $39.900 | 25 al mes |
 | Dominio propio | Aparte | Incluido pagando anual | Aparte | Incluido pagando anual |
 
-- **Perfil:** hasta 150 fotos de productos con precio, diseño genérico con su logo y sus datos, hasta 8 enlaces, mapa, horarios y QR. Primer año incluido.
+- **Perfil:** hasta 150 fotos de productos con precio, diseño genérico con su logo y sus datos, hasta 8 enlaces, mapa, horarios y QR.
 - **Catálogo:** categorías, fotos y precios, pedido a WhatsApp y QR.
 - **Sin mensualidad:** lo mismo que Catálogo, primer año publicado, cambios aparte.
 - **Catálogo y Negocio:** diseño personalizado para el negocio.
@@ -55,7 +55,8 @@ $91.900 la renovación (otra página suya indica precios sin IVA; confirmar en e
 
 | Costo del cliente | Primer año | Desde el segundo |
 |---|---|---|
-| Perfil | $99.900 | $59.900 |
+| Perfil anual | $228.900 | $149.000 |
+| Perfil mensual | $258.700 | $178.800 |
 | Catálogo anual | $848.000 | $599.000 |
 | Catálogo mensual | $967.800 | $718.800 |
 | Catálogo sin mensualidad (sin cambios) | $399.000 | $129.900 |
@@ -87,8 +88,8 @@ a 7 días (2,99 % + $800 + IVA); dominio $110.000; horas con una plantilla ya co
 
 | Venta | Precio | Horas | Queda | Margen | Si tardas el doble |
 |---|---|---|---|---|---|
-| Perfil, primer año (10 productos, plan anterior) | $99.900 | 2 | $45.393 | 45 % | −5 % |
-| Perfil, renovación | $59.900 | 0,5 | $44.317 | 74 % | 53 % |
+| Perfil, primer año (modelo anterior, sin recalcular) | $99.900 | 2 | $45.393 | 45 % | −5 % |
+| Perfil, renovación (modelo anterior, sin recalcular) | $59.900 | 0,5 | $44.317 | 74 % | 53 % |
 | Catálogo, creación | $249.000 | 4 | $139.188 | 56 % | 16 % |
 | Catálogo, mes | $59.900 | 0,6 | $41.817 | 70 % | 45 % |
 | Catálogo, año (con dominio) | $599.000 | 7,2 | $286.735 | 48 % | 18 % |

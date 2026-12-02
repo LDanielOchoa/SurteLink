@@ -32,12 +32,11 @@ const responsable = legal.responsable || `el equipo de ${nombre}`;
 const contacto = legal.correo
   ? `el correo ${legal.correo}`
   : "el formulario de contacto de esta web (sección «Cuéntanos de tu negocio»)";
-const datosResponsable = [
-  legal.responsable && `Responsable: ${legal.responsable}`,
-  legal.documento && `Documento o NIT: ${legal.documento}`,
-  legal.ciudad && `Ciudad: ${legal.ciudad}`,
-  legal.correo && `Correo: ${legal.correo}`,
-].filter((linea): linea is string => Boolean(linea));
+const datosResponsable: string[] = [];
+if (legal.responsable) datosResponsable.push(`Responsable: ${legal.responsable}`);
+if (legal.documento) datosResponsable.push(`Documento o NIT: ${legal.documento}`);
+if (legal.ciudad) datosResponsable.push(`Ciudad: ${legal.ciudad}`);
+if (legal.correo) datosResponsable.push(`Correo: ${legal.correo}`);
 
 export const privacidad: Documento = {
   slug: "privacidad",

@@ -1,0 +1,106 @@
+/*
+ * Tema oscuro para tiendas de marca negra (por ejemplo, letreros dorados).
+ * Se activa con `tema: "oscuro"` en la tienda; el color claro sale de `acento`.
+ * Cambia las variables y corrige las piezas que tenían un blanco fijo.
+ */
+html[data-tema="oscuro"] {
+  --fondo: #0f0b09;
+  --tinta: #f4ede5;
+  --suave: #a99d91;
+  --linea: #2a211b;
+  /* «Blanco» es la superficie de las piezas: aquí, un marrón casi negro. */
+  --blanco: #1b1410;
+  --tarjeta: #19120e;
+  --relleno: rgb(255 238 220 / 7%);
+  --relleno-fuerte: rgb(255 238 220 / 13%);
+  --separador: rgb(255 238 220 / 13%);
+  --sombra-1: 0 1px 2px rgb(0 0 0 / 40%), 0 2px 8px rgb(0 0 0 / 30%);
+  --sombra-2: 0 2px 6px rgb(0 0 0 / 45%), 0 14px 32px -10px rgb(0 0 0 / 70%);
+  /* Texto sobre los botones dorados. */
+  --sobre-marca: #1a110a;
+  color-scheme: dark;
+}
+
+/* Piezas que antes eran blancas o beige fijo */
+html[data-tema="oscuro"] :is(.t-sello, .t-mas, .t-pagos li, .t-info .t-boton-linea, .t-ubicacion > .t-mapa-marco) {
+  background: var(--blanco);
+  color: var(--tinta);
+}
+html[data-tema="oscuro"] .t-corazon,
+html[data-tema="oscuro"] :is(.t-ampliar, .t-flecha) {
+  background: rgb(27 20 16 / 92%);
+  color: var(--tinta);
+}
+html[data-tema="oscuro"] :is(.t-rapida-tallas) {
+  background: rgb(27 20 16 / 96%);
+}
+html[data-tema="oscuro"] :is(.t-rapida-tallas button:hover:not(:disabled), .t-enlaces :is(a, button):hover) {
+  background: #2a2019;
+}
+html[data-tema="oscuro"] :is(.t-resultados button, .t-tarjeta-foto, .t-galeria button, .t-mi-talla, .t-deshacer, .t-recoger) {
+  background: #241b15;
+}
+html[data-tema="oscuro"] .t-visor-pasos {
+  background: var(--blanco);
+}
+html[data-tema="oscuro"] .t-puntos button::before {
+  background: rgb(244 237 229 / 45%);
+}
+html[data-tema="oscuro"] .t-interruptor input {
+  background: #3a2f27;
+}
+html[data-tema="oscuro"] .t-aviso {
+  background: #f4ede5;
+  color: #1a110a;
+}
+html[data-tema="oscuro"] .t-muestra {
+  background: #1b1410;
+  color: #d9cdc0;
+}
+html[data-tema="oscuro"] .t-muestra a {
+  color: var(--marca);
+}
+html[data-tema="oscuro"] .t-qr {
+  background: #fff;
+}
+html[data-tema="oscuro"] :is(.t-estado, .t-monograma) {
+  border-color: var(--fondo);
+}
+html[data-tema="oscuro"] .t-estado {
+  background: rgb(255 238 220 / 9%);
+  color: var(--tinta);
+}
+html[data-tema="oscuro"] .t-enlaces :is(a, button) {
+  background: rgb(255 238 220 / 8%);
+  color: var(--tinta);
+}
+/* Los logos oscuros (TikTok, Maps) se ven sobre fondo claro: se les da un círculo claro. */
+html[data-tema="oscuro"] .t-enlaces img {
+  padding: 3px;
+  border-radius: 50%;
+  background: #f4ede5;
+}
+html[data-tema="oscuro"] .t-sello.t-sello-marca {
+  background: var(--marca);
+  color: var(--sobre-marca);
+}
+html[data-tema="oscuro"] .t-estado::before {
+  background: #8d8177;
+}
+html[data-tema="oscuro"] .t-estado-abierto::before {
+  background: #4ad083;
+}
+@media (min-width: 800px) {
+  html[data-tema="oscuro"] .t-monograma {
+    border-color: var(--tarjeta);
+  }
+  html[data-tema="oscuro"] .t-frase {
+    color: #cfc3b7;
+  }
+  html[data-tema="oscuro"] .t-meta {
+    color: #b9ada1;
+  }
+  html[data-tema="oscuro"] .t-estado {
+    background: rgb(255 238 220 / 10%);
+  }
+}

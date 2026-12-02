@@ -57,6 +57,8 @@ export interface Tienda {
   plan: PlanTienda;
   nombre: string;
   iniciales: string;
+  /** Logo redondo o cuadrado (en fotos/). Si lo pones, reemplaza a las iniciales en la portada. */
+  logo?: string;
   frase: string;
   ciudad: string;
   direccion: string;
@@ -66,8 +68,12 @@ export interface Tienda {
   ubicacion?: { lat: number; lng: number };
   /** Con indicativo y sin espacios: 573001234567 */
   whatsapp: string;
-  /** Color de la marca. Debe ser oscuro porque lleva texto blanco encima. */
+  /** Color de la marca. En el tema claro debe ser oscuro porque lleva texto blanco encima. */
   color: string;
+  /** Aspecto de la página. «oscuro» es para marcas de fondo negro, como letreros dorados. Por defecto, claro. */
+  tema?: "claro" | "oscuro";
+  /** Solo en tema oscuro: el color claro de botones y detalles, por ejemplo un dorado. */
+  acento?: string;
   portada: string;
   horario: Franja[];
   enlaces: Enlace[];
@@ -88,8 +94,9 @@ export interface Imagen {
 export type ProductoListo = Producto & { imagenes: Imagen[] };
 
 /** La tienda con las fotos ya optimizadas, lista para pintar. */
-export type TiendaLista = Omit<Tienda, "portada" | "productos"> & {
+export type TiendaLista = Omit<Tienda, "portada" | "productos" | "logo"> & {
   slug: string;
   portada: Imagen;
+  logo?: Imagen;
   productos: ProductoListo[];
 };

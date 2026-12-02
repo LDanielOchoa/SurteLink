@@ -78,10 +78,10 @@ export const faqs = [
   },
   {
     q: "¿Cómo cambio productos o precios después?",
-    a: "Nos envías el cambio por WhatsApp y lo publicamos. El plan Catálogo incluye 12 cambios al mes, Negocio 25 y Perfil 2 al año.",
+    a: "Nos envías el cambio por WhatsApp y lo publicamos. El plan Catálogo incluye 12 cambios al mes, Negocio 25 y Perfil 2 al mes.",
   },
   {
     q: "¿Cuánto cuesta?",
-    a: "Perfil cuesta $99.900 el primer año. Catálogo tiene una creación de $249.000 más $59.900 al mes o $599.000 al año. Negocio, $549.000 de creación más $119.900 al mes o $1.199.000 al año. También hay Catálogo sin mensualidad por $399.000 el primer año.",
+    a: "Perfil tiene una creación de $79.900 más $14.900 al mes o $149.000 al año. Catálogo tiene una creación de $249.000 más $59.900 al mes o $599.000 al año. Negocio, $549.000 de creación más $119.900 al mes o $1.199.000 al año. También hay Catálogo sin mensualidad por $399.000 el primer año.",
   },
 ] as const;

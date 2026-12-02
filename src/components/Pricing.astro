@@ -28,10 +28,10 @@ const perMonth = (yearly: number) => money(Math.round(yearly / 12));
       <p class="mx-auto">Precios claros en pesos colombianos. Nosotros armamos tu página y tú eliges cómo pagar.</p>
     </header>
 
-    <div class="pricing" data-pricing data-billing="anual">
+    <div class="pricing" data-pricing data-billing="mensual">
       <div class="billing" role="group" aria-label="Forma de pago" data-reveal>
-        <button type="button" data-set-billing="mensual" aria-pressed="false">Mensual</button>
-        <button type="button" data-set-billing="anual" aria-pressed="true">Anual <em>2 meses gratis</em></button>
+        <button type="button" data-set-billing="mensual" aria-pressed="true">Mensual</button>
+        <button type="button" data-set-billing="anual" aria-pressed="false">Anual <em>2 meses gratis</em></button>
       </div>
 
       <ul class="plans">

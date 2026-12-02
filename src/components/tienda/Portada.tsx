@@ -19,7 +19,7 @@ export default function Portada({
   onVer,
   onMapa,
 }: {
-  tienda: Pick<TiendaLista, "portada" | "iniciales" | "nombre" | "frase" | "direccion" | "ciudad" | "enlaces" | "whatsapp">;
+  tienda: Pick<TiendaLista, "portada" | "logo" | "iniciales" | "nombre" | "frase" | "direccion" | "ciudad" | "enlaces" | "whatsapp">;
   /** Texto del botón que baja al catálogo o a la carta. */
   verTexto: string;
   estado?: { abierto: boolean; texto: string };
@@ -32,7 +32,7 @@ export default function Portada({
       <img src={tienda.portada.src} srcSet={tienda.portada.srcSet} sizes="(min-width: 800px) 64vw, 100vw" alt="" fetchPriority="high" />
       <div className="t-perfil">
         <span className="t-monograma" aria-hidden="true">
-          {tienda.iniciales}
+          {tienda.logo ? <img src={tienda.logo.src} srcSet={tienda.logo.srcSet} sizes="76px" alt="" /> : tienda.iniciales}
         </span>
         <h1>{tienda.nombre}</h1>
         <p className="t-frase">{tienda.frase}</p>

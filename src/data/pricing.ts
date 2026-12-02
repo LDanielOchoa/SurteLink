@@ -26,8 +26,8 @@ export const plans: Plan[] = [
     id: "perfil",
     name: "Perfil",
     summary: "Para presentarte y mostrar tus productos.",
-    setup: 99900,
-    renewal: 59900,
+    setup: 79900,
+    recurring: { monthly: 14900, yearly: 149000 },
     deliveryDays: 3,
     features: [
       "Hasta 150 fotos de productos, con precio",
@@ -35,7 +35,7 @@ export const plans: Plan[] = [
       "Hasta 8 enlaces",
       "Mapa y horarios",
       "Código QR para imprimir",
-      "2 cambios al año",
+      "2 cambios al mes",
     ],
   },
   {

@@ -26,7 +26,7 @@ Requiere Node 22.12 o superior. Se usa Astro 6 porque Astro 7 pide Node 22.23.4 
 | Planes, precios y condiciones | `src/data/pricing.ts` |
 | Preguntas, pasos y rubros | `src/data/content.ts` (la respuesta de precios se actualiza aparte) |
 | Negocios de ejemplo de la demo | `src/data/demo.ts` y `public/photos/` |
-| Páginas de tiendas (demo de ropa en `/tienda/luna-moda/`) | `src/tiendas/` · [guía](docs/plantilla-ropa.md) |
+| Páginas de tiendas (demos de ropa en `/tienda/luna-moda/` y `/tienda/kao-store/`) | `src/tiendas/` · [guía](docs/plantilla-ropa.md) |
 | Cartas de restaurantes (demo en `/restaurante/brasa-y-pan/`) | `src/restaurantes/` · [guía](docs/plantilla-restaurante.md) · [mercado](docs/mercado-restaurantes.md) |
 | Política de privacidad y datos de contacto del responsable | falta crearla |
 
